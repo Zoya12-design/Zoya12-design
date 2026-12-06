@@ -52,6 +52,19 @@ Currently working as a **Front-End / AI Engineering Intern at FlyRank**, I enjoy
       <p align="center"><a href="https://github.com/Zoya12-design/GestureX">Explore Project ↗</a></p>
     </td>
   </tr>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3 align="center">🧭 CampusFinds</h3>
+      <p align="center">
+        <a href="https://github.com/Zoya12-design/screenshot-perfect">
+          <img src="https://capsule-render.vercel.app/api?type=rect&color=0:172B4D,100:315B78&height=145&section=header&text=CampusFinds&fontSize=38&fontColor=ffffff&desc=Campus%20Discovery%20Platform&descSize=13&descAlignY=72" width="100%" alt="CampusFinds project graphic" />
+        </a>
+      </p>
+      <p>A campus-focused discovery platform designed to help students explore and find useful campus resources through a clean, responsive interface.</p>
+      <p><strong>Tech:</strong> React 19 · TypeScript · Vite · Tailwind CSS · Supabase</p>
+      <p align="center"><a href="https://screenshot-perfect-pink.vercel.app/">Live Demo ↗</a> · <a href="https://github.com/Zoya12-design/screenshot-perfect">Source Code ↗</a></p>
+    </td>
+  </tr>
 </table>
 
 ---
